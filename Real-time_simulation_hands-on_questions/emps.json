@@ -1,0 +1,14 @@
+{
+    "E101": {
+        "name": "John",
+        "salary": 50000
+    },
+    "E102": {
+        "name": "Alice",
+        "salary": 60000
+    },
+    "E103": {
+        "name": "Peter",
+        "salary": 55000
+    }
+}
